@@ -88,9 +88,22 @@
 ---
 ## 📊 GitHub Stats
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=pachec0js&show_icons=true&count_private=true&hide_border=true&title_color=ff91a4&icon_color=00FFFF&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pachec0js&hide_border=true&title_color=ff91a4&text_color=00FFFF&bg_color=0d1117" />
+<div align="center">
+  <table style="border: none;">
+    <tr style="border: none;">
+      <td style="vertical-align: middle; border: none;">
+        <a href="https://awesome-github-stats.azurewebsites.net/user-stats/efpatti?cardType=level&theme=shades-of-purple&preferLogin=true">
+          <img alt="pachec0js's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/pachec0js?cardType=level&theme=shades-of-purple&preferLogin=true" width="400" />
+        </a>
+      </td>
+      <td style="vertical-align: middle; border: none;">
+        <img src="https://streak-stats.demolab.com/?user=pachec0js&theme=shades-of-purple&hide_border=false"
+             alt="pachec0js's Streak"
+             width="400"
+             onerror="this.onerror=null; this.src='https://via.placeholder.com/400x150?text=Streak+indisponível';" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 
