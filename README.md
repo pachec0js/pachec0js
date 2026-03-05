@@ -1,6 +1,6 @@
 <div align="center">
 
-# Fábio Pacheo
+# Fábio Pacheco
 
 🎓 Technical Degree in Systems Development — SENAI  
 📊 Data Science Undergraduate Student (incoming)  
